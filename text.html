@@ -1,0 +1,88 @@
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Shine Text Animation</title>
+    <style>
+    html {
+    background-color: #333;
+    text-align: center;
+  }
+
+  body {
+    padding-top: 3em;
+  }
+
+  .shine,
+  .chrome {
+    font-size: 1em;
+    margin: 0 auto;
+    margin-bottom: 1em;
+    font-weight: bold;
+  }
+
+ .text-shine {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+  color: #222;
+  background: linear-gradient(
+    to right,
+    #222 0%,
+    #222 40%,
+    #fff 50%,
+    #222 60%,
+    #222 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shine 3s linear infinite;
+}
+
+/* Optional chrome-style variant */
+.chrome {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+  color: #ccc;
+  background: linear-gradient(
+    -40deg,
+    #222 0%,
+    #222 40%,
+    #fff 50%,
+    #222 60%,
+    #222 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shine 3s linear infinite;
+}
+
+
+  @-webkit-keyframes shine {
+    0%, 10% {
+      background-position: -1000px;
+    }
+    20% {
+      background-position: top left;
+    }
+    90% {
+      background-position: top right;
+    }
+    100% {
+      background-position: 1000px;
+    }
+  }
+  </style>
+  </head>
+  <body>
+
+    <div class="text-shine">Shine Bright Like a Diamond</div>
+    <div class="chrome">Shine Bright Like a Diamond</div>
+
+  </body>
+</html>
